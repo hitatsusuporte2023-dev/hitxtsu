@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil | Neon Cyber</title>
+  <meta name="description" content="Página pessoal premium com estética cyberpunk minimalista azul neon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+  <div class="fog fog-one layer" data-depth="0.06"></div>
+  <div class="fog fog-two layer" data-depth="0.1"></div>
+  <div class="ambient layer" data-depth="0.03"></div>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <main>
+    <section class="hero section">
+      <article class="hero-card parallax layer" data-depth="0.05">
+        <p class="tag">Cyber Minimal Profile</p>
+        <h1 id="heroName">SEU NOME</h1>
+        <p class="subtitle">Criando experiências visuais modernas, fluidas e cinematográficas.</p>
+
+        <nav class="socials" aria-label="Redes sociais">
+          <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </nav>
+      </article>
+      
+    </section>
+
+    <section class="about section" id="about">
+      <header class="section-head reveal">
+        <h2>Sobre</h2>
+        <p class="type-target" data-text="Uma visão pessoal com estética futurista e foco em elegância visual."></p>
+      </header>
+
+      <svg class="about-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M5,15 C25,10 30,40 50,42 C68,44 75,20 95,25" />
+        <path d="M6,55 C25,52 30,72 52,76 C70,80 82,66 96,70" />
+      </svg>
+
+      <div class="grid">
+        <article class="card reveal"><h3>Sobre mim</h3><p class="type-target" data-text="Perfil focado em design limpo, atmosfera cinematográfica e presença digital premium."></p></article>
+        <article class="card reveal"><h3>Interesses</h3><p class="type-target" data-text="Interfaces futuristas, motion suave, UX minimalista e identidade visual autoral."></p></article>
+        <article class="card reveal"><h3>Jogos</h3><p class="type-target" data-text="Competitivo, estratégia e experiências com direção de arte impactante."></p></article>
+        <article class="card reveal"><h3>Música</h3><p class="type-target" data-text="Eletrônica, synthwave e trilhas atmosféricas para foco e criação."></p></article>
+        <article class="card reveal"><h3>Tecnologia</h3><p class="type-target" data-text="Web moderna com HTML, CSS e JavaScript puro, performance e refinamento visual."></p></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
